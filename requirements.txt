@@ -1,0 +1,9 @@
+@"
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+joblib
+jinja2
+"@ | Out-File -Encoding utf8 requirements.txt

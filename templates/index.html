@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credit Card Loan Approval</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+
+        <!-- Hero Header -->
+        <header class="hero">
+            <div class="hero-badge">AI-Powered Decision Engine</div>
+            <h1>Credit Card <span>Loan Approval</span></h1>
+            <p>Enter applicant details below to get an instant ML-based approval prediction.</p>
+        </header>
+
+        <!-- Main Card -->
+        <main class="card">
+            <form id="loanForm">
+                <div class="section-title">Applicant Information</div>
+
+                <div class="grid">
+                    <label>
+                        <span>Age</span>
+                        <input type="number" name="age" value="35" min="18" max="100" required>
+                    </label>
+
+                    <label>
+                        <span>Annual Income ($)</span>
+                        <input type="number" name="income" value="80000" min="0" required>
+                    </label>
+
+                    <label>
+                        <span>Loan Amount ($)</span>
+                        <input type="number" name="loan_amount" value="20000" min="0" required>
+                    </label>
+
+                    <label>
+                        <span>Term (months)</span>
+                        <input type="number" name="loan_term_months" value="36" min="1" required>
+                    </label>
+
+                    <label>
+                        <span>Credit Score</span>
+                        <input type="number" name="credit_score" value="750" min="300" max="850" required>
+                    </label>
+
+                    <label>
+                        <span>Employment Years</span>
+                        <input type="number" name="employment_years" value="5" min="0" required>
+                    </label>
+
+                    <label>
+                        <span>Existing Debt ($)</span>
+                        <input type="number" name="existing_debt" value="5000" min="0" required>
+                    </label>
+
+                    <label>
+                        <span>Dependents</span>
+                        <input type="number" name="dependents" value="1" min="0" required>
+                    </label>
+
+                    <label>
+                        <span>Education</span>
+                        <select name="education">
+                            <option value="graduate">Graduate</option>
+                            <option value="not_graduate">Not Graduate</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        <span>Self Employed</span>
+                        <select name="self_employed">
+                            <option value="no">No</option>
+                            <option value="yes">Yes</option>
+                        </select>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-submit">Check Approval</button>
+            </form>
+
+            <!-- Result Panel -->
+            <div id="result" class="result hidden">
+                <div class="result-header">
+                    <span id="decisionBadge" class="badge">—</span>
+                    <h2 id="decisionText">—</h2>
+                </div>
+
+                <div class="prob-block">
+                    <div class="prob-label">
+                        <span>Approval Probability</span>
+                        <strong id="probValue">0%</strong>
+                    </div>
+                    <div class="prob-track">
+                        <div id="probBar" class="prob-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            Built with FastAPI + Scikit-learn · Minor Project
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
